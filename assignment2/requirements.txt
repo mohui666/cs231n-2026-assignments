@@ -1,0 +1,9 @@
+numpy>=2.0,<3
+matplotlib>=3.8,<4
+pillow>=10,<14
+imageio>=2.34,<3
+h5py>=3.10,<4
+future>=1.0,<2
+six>=1.16,<2
+ipykernel>=6.29,<8
+nbconvert>=7.16,<8
