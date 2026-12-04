@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+/pretrained_model/
+/cs231n/saved/
+/cs231n/exp/
+/cs231n/datasets/cifar-10-batches-py/
+/cs231n/datasets/coco_captioning/
+/cs231n/datasets/DAVIS/
+/cs231n/datasets/emoji_data.npz
+/cs231n/datasets/text_embeddings.pt

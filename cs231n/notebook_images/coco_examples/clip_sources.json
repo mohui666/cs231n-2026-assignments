@@ -1,0 +1,83 @@
+[
+  {
+    "caption_row": 135428,
+    "image_index": 31500,
+    "url": "http://farm3.staticflickr.com/2785/4435078303_3cc55bbb0b_z.jpg",
+    "source": "https://farm3.staticflickr.com/2785/4435078303_3cc55bbb0b_z.jpg",
+    "width": 640,
+    "height": 427
+  },
+  {
+    "caption_row": 122586,
+    "image_index": 9749,
+    "url": "http://farm3.staticflickr.com/2682/4292472651_266d66cc7d_z.jpg",
+    "source": "https://farm3.staticflickr.com/2682/4292472651_266d66cc7d_z.jpg",
+    "width": 640,
+    "height": 517
+  },
+  {
+    "caption_row": 122814,
+    "image_index": 24095,
+    "url": "http://farm1.staticflickr.com/69/198359973_d1d3ccdfac_z.jpg",
+    "source": "https://farm1.staticflickr.com/69/198359973_d1d3ccdfac_z.jpg",
+    "width": 640,
+    "height": 480
+  },
+  {
+    "caption_row": 133173,
+    "image_index": 29333,
+    "url": "http://farm5.staticflickr.com/4113/4947337562_ae75a40c79_z.jpg",
+    "coco_image_id": 556028,
+    "source": "https://s3.amazonaws.com/images.cocodataset.org/val2014/COCO_val2014_000000556028.jpg",
+    "width": 640,
+    "height": 426
+  },
+  {
+    "caption_row": 176639,
+    "image_index": 20393,
+    "url": "http://farm4.staticflickr.com/3101/3088258508_c568112710_z.jpg",
+    "source": "https://farm4.staticflickr.com/3101/3088258508_c568112710_z.jpg",
+    "width": 426,
+    "height": 640
+  },
+  {
+    "caption_row": 163828,
+    "image_index": 29545,
+    "url": "http://farm7.staticflickr.com/6057/6225578706_25d3693e3b_z.jpg",
+    "source": "https://farm7.staticflickr.com/6057/6225578706_25d3693e3b_z.jpg",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "caption_row": 98169,
+    "image_index": 1720,
+    "url": "http://farm3.staticflickr.com/2730/4154800963_a440d5988d_z.jpg",
+    "source": "https://farm3.staticflickr.com/2730/4154800963_a440d5988d_z.jpg",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "caption_row": 6931,
+    "image_index": 15539,
+    "url": "http://farm6.staticflickr.com/5265/5597770942_3577375952_z.jpg",
+    "source": "https://farm6.staticflickr.com/5265/5597770942_3577375952_z.jpg",
+    "width": 640,
+    "height": 427
+  },
+  {
+    "caption_row": 19488,
+    "image_index": 19507,
+    "url": "http://farm8.staticflickr.com/7153/6756782903_f4b54e8564_z.jpg",
+    "source": "https://farm8.staticflickr.com/7153/6756782903_f4b54e8564_z.jpg",
+    "width": 426,
+    "height": 640
+  },
+  {
+    "caption_row": 175760,
+    "image_index": 15272,
+    "url": "http://farm1.staticflickr.com/27/47308227_f499b70e04_z.jpg",
+    "source": "https://farm1.staticflickr.com/27/47308227_f499b70e04_z.jpg",
+    "width": 640,
+    "height": 480
+  }
+]

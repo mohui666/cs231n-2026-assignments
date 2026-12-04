@@ -1,0 +1,78 @@
+{
+  "inspect_train": [
+    {
+      "image_index": 53369,
+      "url": "http://farm8.staticflickr.com/7156/6503408451_f71f61ebc7_z.jpg",
+      "retrieved_url": "https://farm8.staticflickr.com/7156/6503408451_f71f61ebc7_z.jpg",
+      "file": "6c09ff8f4c7dfcb9fbc3c6e1.jpg",
+      "size": [
+        640,
+        420
+      ]
+    },
+    {
+      "image_index": 33670,
+      "url": "http://farm2.staticflickr.com/1188/1028296811_c5992aa006_z.jpg",
+      "retrieved_url": "https://farm2.staticflickr.com/1188/1028296811_c5992aa006_z.jpg",
+      "file": "3114d236ae89b6045430e590.jpg",
+      "size": [
+        370,
+        640
+      ]
+    },
+    {
+      "image_index": 10735,
+      "url": "http://farm3.staticflickr.com/2590/4145409315_96c7320307_z.jpg",
+      "retrieved_url": "https://farm3.staticflickr.com/2590/4145409315_96c7320307_z.jpg",
+      "file": "33e379a2101639852d764a12.jpg",
+      "size": [
+        640,
+        480
+      ]
+    }
+  ],
+  "sample_train": [
+    {
+      "image_index": 77186,
+      "url": "http://farm4.staticflickr.com/3529/3981472523_e3375e4a65_z.jpg",
+      "retrieved_url": "https://farm4.staticflickr.com/3529/3981472523_e3375e4a65_z.jpg",
+      "file": "f2f60dadbe195a2b2ba75418.jpg",
+      "size": [
+        640,
+        427
+      ]
+    },
+    {
+      "image_index": 25245,
+      "url": "http://farm5.staticflickr.com/4151/5003644046_1122a796c9_z.jpg",
+      "retrieved_url": "https://farm5.staticflickr.com/4151/5003644046_1122a796c9_z.jpg",
+      "file": "4833cdf8ca977d11432fc839.jpg",
+      "size": [
+        427,
+        640
+      ]
+    }
+  ],
+  "sample_val": [
+    {
+      "image_index": 35814,
+      "url": "http://farm8.staticflickr.com/7177/6908125319_9da1eb963b_z.jpg",
+      "retrieved_url": "https://farm8.staticflickr.com/7177/6908125319_9da1eb963b_z.jpg",
+      "file": "c6942e3aeadb405ad2b3dfa1.jpg",
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "image_index": 22949,
+      "url": "http://farm9.staticflickr.com/8428/7734310134_431905356e_z.jpg",
+      "retrieved_url": "https://farm9.staticflickr.com/8428/7734310134_431905356e_z.jpg",
+      "file": "78a45ca933c7d259a50667e9.jpg",
+      "size": [
+        480,
+        640
+      ]
+    }
+  ]
+}
